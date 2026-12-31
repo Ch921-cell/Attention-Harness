@@ -1,0 +1,21 @@
+# Core deps used by Attention Harness streaming + monitor agent + attention hook.
+# Pin only when you have a known-good combo on the target server.
+
+# Qwen3VLForConditionalGeneration ships in recent transformers.
+# Use >=4.51 (Qwen3-VL added) or whichever release matches your weights.
+transformers>=4.51.0
+accelerate>=0.30.0
+
+# Tensor / runtime.
+torch>=2.2.0
+# Optional but recommended: flash-attention for fast prefill+decode.
+# Install via your platform's prebuilt wheel, e.g.:
+#   pip install flash-attn --no-build-isolation
+# flash-attn>=2.5.0
+
+# I/O for chat-template inputs (image bytes etc.).
+Pillow>=10.0.0
+numpy>=1.24
+
+# Used by Attention Harness to render attention-trend plots and spatial heatmaps.
+matplotlib>=3.7

@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Runtime outputs & logs
+outputs/
+framework/outputs/
+*.log
+
+# Local datasets, checkpoints, and binaries
+data/
+*.parquet
+*.pkl
+*.whl
+*.pt
+*.pth
+*.safetensors
+
+# Environment & OS
+.env
+.venv/
+.DS_Store
