@@ -27,7 +27,7 @@
 <p><sup>∗</sup> Equal contribution. <sup>†</sup> Corresponding author.</p>
 
 <a href="https://github.com/Ch921-cell/Attention-Harness"><img src="https://img.shields.io/badge/Code-GitHub-111111"></a>
-<a href="#-citation"><img src="https://img.shields.io/badge/Paper-Coming%20Soon-b31b1b?style=flat&logo=arxiv&logoColor=white"></a>
+<a href="https://arxiv.org/pdf/2612.47852"><img src="https://img.shields.io/badge/Paper-arXiv%202612.47852-b31b1b?style=flat&logo=arxiv&logoColor=white"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg"></a>
 
 Official repository for **Attention Harness**.
