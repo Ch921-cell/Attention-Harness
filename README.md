@@ -115,11 +115,14 @@ We use [VLMEvalKit](https://github.com/open-compass/VLMEvalKit) for evaluation.
 If you find Attention Harness useful in your research, please cite our paper:
 
 ```bibtex
-@inproceedings{chen2027attentionharness,
-    title={Attention Harness: An Intrinsic Dashboard for Monitoring Visual Reasoning},
-    author={Jianmin Chen and Jiaqi Tang and Wei Wei and Yuyang Xia and Ruizheng Wu and Pengguang Chen and Jiangbo Lu and Shu Liu and Botong Geng and Yingying Yan and Qianzhou Wang and Lei Zhang and Qifeng Chen},
-    booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
-    year={2027}
+@misc{chen2026attentionharnessintrinsicdashboard,
+      title={Attention Harness: An Intrinsic Dashboard for Monitoring Visual Reasoning}, 
+      author={Jianmin Chen and Jiaqi Tang and Wei Wei and Yuyang Xia and Ruizheng Wu and Pengguang Chen and Jiangbo Lu and Shu Liu and Botong Geng and Yingying Yan and Qianzhou Wang and Lei Zhang and Qifeng Chen},
+      year={2026},
+      eprint={2612.47852},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.47852}, 
 }
 ```
 
